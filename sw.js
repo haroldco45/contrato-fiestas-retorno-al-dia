@@ -1,5 +1,5 @@
 // Service worker — Contrato Fiestas del Retorno al Día
-const VERSION = 'retorno463-v1.0.0';
+const VERSION = 'retorno463-v1.0.1';
 const BASE = ['./', 'index.html', 'styles.css', 'app.js', 'manifest.json',
   'img/afiche.jpg', 'img/escenario.jpg', 'img/artistas.jpg', 'img/noche.jpg', 'img/logo-fiestas.jpg', 'img/icon-192.png', 'img/icon-512.png'];
 
