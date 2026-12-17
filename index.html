@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contrato Fiestas del Retorno al Día · CPS-463-2026 · Caucasia</title>
+<meta name="description" content="Control ciudadano al contrato CPS-463-2026 de las Fiestas del Retorno de Caucasia: $1.047 millones por contratación directa. ¿En qué se gastó la plata? Datos de SECOP en vivo y derecho de petición.">
+<meta name="theme-color" content="#0a0c1e">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vibras Positivas HM">
+<meta property="og:title" content="$1.047 millones: ¿en qué se gastó la plata de las Fiestas del Retorno?">
+<meta property="og:description" content="Contrato CPS-463-2026 de la Alcaldía de Caucasia, por contratación directa. Míralo en vivo desde SECOP y exige cuentas con un derecho de petición.">
+<meta property="og:image" content="https://contrato-fiestas-retorno-al-dia.netlify.app/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://contrato-fiestas-retorno-al-dia.netlify.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://contrato-fiestas-retorno-al-dia.netlify.app/img/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#inicio"><span class="tag">463</span><span data-i18n="brand">Contrato al Día</span></a>
+  <div class="top-actions">
+    <button id="btn-refresh" class="btn-ghost" data-i18n="refresh">Actualizar</button>
+    <button id="btn-lang" class="btn-lang" aria-label="Language">EN</button>
+  </div>
+</header>
+
+<nav class="tabs" id="tabs">
+  <a href="#hoy" data-i18n="nav_hoy">Hoy</a>
+  <a href="#plata" data-i18n="nav_plata">La plata</a>
+  <a href="#contrato" data-i18n="nav_contrato">Contrato</a>
+  <a href="#historial" data-i18n="nav_hist">Año a año</a>
+  <a href="#contratista" data-i18n="nav_contratista">Contratista</a>
+  <a href="#preguntas" data-i18n="nav_preg">Preguntas</a>
+  <a href="#peticion" data-i18n="nav_pet">Petición</a>
+  <a href="#documentos" data-i18n="nav_docs">Documentos</a>
+  <a href="#noticias" data-i18n="nav_news">Noticias</a>
+</nav>
+
+<main>
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <div class="hero-bg" style="background-image:url('img/escenario.jpg')"></div>
+  <div class="hero-in">
+    <p class="kicker" data-i18n="hero_kicker">Control ciudadano · Caucasia, Antioquia</p>
+    <h1><span data-i18n="hero_h1a">¿En qué se gastó la plata de las</span> <em data-i18n="hero_h1b">Fiestas del Retorno 2026?</em></h1>
+    <div class="big-money"><span id="money-counter">$0</span></div>
+    <p class="hero-sub" data-i18n-html="hero_sub">Contrato <b>CPS-463-2026</b> · Alcaldía de Caucasia con la <b>Corporación de Medios de Antioquia</b> · por <b>contratación directa</b>, sin otros oferentes.</p>
+    <div class="hero-pills">
+      <span class="pill hot" id="pill-estado">—</span>
+      <span class="pill" id="pill-pagado">—</span>
+      <span class="pill" id="pill-vencido">—</span>
+    </div>
+    <div class="hero-cta">
+      <a href="#peticion" class="btn-main" data-i18n="cta_pet">Exigir cuentas ahora</a>
+      <a href="#plata" class="btn-sec" data-i18n="cta_plata">Ver de dónde salió la plata</a>
+    </div>
+  </div>
+  <div class="ticker"><div class="ticker-in" id="ticker"></div></div>
+</section>
+
+<!-- HOY -->
+<section id="hoy" class="sec">
+  <div class="sec-head">
+    <p class="eyebrow" id="hoy-fecha">Hoy</p>
+    <h2 data-i18n="hoy_h">Hoy en el contrato</h2>
+    <p class="live" id="live-status"><span class="dot"></span><span data-i18n="live_wait">Consultando SECOP en vivo…</span></p>
+  </div>
+  <div class="hoy-grid" id="hoy-grid"></div>
+  <div class="card timeline-card">
+    <h3 data-i18n="cambios_h">Lo último que ha pasado</h3>
+    <ol class="timeline" id="cambios"></ol>
+    <p class="small" id="robot-info"></p>
+  </div>
+</section>
+
+<!-- PLATA -->
+<section id="plata" class="sec dark">
+  <div class="photo-strip" style="background-image:url('img/noche.jpg')"></div>
+  <div class="sec-head">
+    <p class="eyebrow" data-i18n="plata_eye">CDP 01410 · 12 de noviembre de 2026</p>
+    <h2 data-i18n="plata_h">De dónde salió la plata</h2>
+    <p class="lead" data-i18n-html="plata_lead">El certificado de disponibilidad presupuestal muestra que <b>el 58 % del contrato se pagó con el presupuesto de emprendimiento</b>, cuya meta es formular planes de negocio, y no con el de cultura.</p>
+  </div>
+  <div class="stack" id="stack"></div>
+  <div class="fuentes" id="fuentes"></div>
+  <div class="card warn">
+    <h3 data-i18n="gasto_h">¿Y en qué se gastó?</h3>
+    <div id="desglose"></div>
+  </div>
+  <div class="mini-grid" id="mini-math"></div>
+</section>
+
+<!-- CONTRATO -->
+<section id="contrato" class="sec">
+  <div class="sec-head">
+    <p class="eyebrow" data-i18n="ficha_eye">Ficha oficial en SECOP II</p>
+    <h2 data-i18n="ficha_h">El contrato, punto por punto</h2>
+  </div>
+  <div class="ficha" id="ficha"></div>
+  <div class="card evento">
+    <img src="img/artistas.jpg" alt="Artistas anunciados en el afiche oficial de las Fiestas del Retorno 2026" loading="lazy">
+    <div>
+      <h3 data-i18n="evento_h">Lo que se vio en tarima</h3>
+      <p id="evento-txt"></p>
+      <div class="chips" id="artistas"></div>
+    </div>
+  </div>
+</section>
+
+<!-- HISTORIAL -->
+<section id="historial" class="sec dark">
+  <div class="sec-head">
+    <p class="eyebrow" data-i18n="hist_eye">SECOP II · contratos de las Fiestas del Retorno</p>
+    <h2 data-i18n="hist_h">Año a año: cada vez más plata, siempre a dedo</h2>
+    <p class="lead" data-i18n="hist_lead">Todos los contratos encontrados para las fiestas se hicieron por contratación directa y cada año con un contratista distinto.</p>
+  </div>
+  <div class="bars" id="bars"></div>
+  <p class="small" id="hist-rel"></p>
+</section>
+
+<!-- CONTRATISTA -->
+<section id="contratista" class="sec">
+  <div class="sec-head">
+    <p class="eyebrow">NIT 901.002.135</p>
+    <h2 data-i18n="cont_h">¿Quién es la Corporación de Medios de Antioquia?</h2>
+    <p class="lead" id="cont-lead"></p>
+  </div>
+  <div class="list" id="cont-list"></div>
+</section>
+
+<!-- PREGUNTAS -->
+<section id="preguntas" class="sec dark">
+  <div class="photo-strip" style="background-image:url('img/afiche.jpg');background-position:center 40%"></div>
+  <div class="sec-head">
+    <h2 data-i18n="preg_h">Las preguntas que la Alcaldía debe responder</h2>
+    <p class="lead" data-i18n="preg_lead">Nada de esto prueba un delito. Son dudas que salen de los documentos públicos y que se resuelven con documentos.</p>
+  </div>
+  <div class="q-grid" id="q-grid"></div>
+</section>
+
+<!-- PETICION -->
+<section id="peticion" class="sec">
+  <div class="sec-head">
+    <p class="eyebrow" data-i18n="pet_eye">Modelo de control ciudadano · Ley 1755 de 2015</p>
+    <h2 data-i18n="pet_h">Derecho de petición: una sola carta, a todas las entidades</h2>
+    <p class="lead" data-i18n="pet_lead">Llene sus datos, revise la carta y envíela de una vez a la Alcaldía, el Concejo, la Personería, la Contraloría de Antioquia y la Procuraduría. Tienen 10 días hábiles para entregarle los documentos.</p>
+  </div>
+  <div class="pet-wrap">
+    <form class="card pet-form" id="pet-form" autocomplete="on">
+      <label><span data-i18n="f_nombre">Nombre completo</span><input name="nombre" required autocomplete="name"></label>
+      <label><span data-i18n="f_cc">Cédula</span><input name="cc" inputmode="numeric" required></label>
+      <label><span data-i18n="f_ciudad">Municipio donde vive</span><input name="ciudad" value="Caucasia, Antioquia"></label>
+      <label><span data-i18n="f_dir">Dirección (opcional)</span><input name="dir" autocomplete="street-address"></label>
+      <label><span data-i18n="f_mail">Correo para la respuesta</span><input name="correo" type="email" required autocomplete="email"></label>
+      <label><span data-i18n="f_tel">Celular (opcional)</span><input name="tel" inputmode="tel" autocomplete="tel"></label>
+      <div class="dest">
+        <p class="small" data-i18n="f_dest">Va dirigida a:</p>
+        <ul id="dest-list"></ul>
+      </div>
+      <div class="pet-btns">
+        <button type="button" class="btn-main" id="btn-send" data-i18n="b_send">Enviar a todas las entidades</button>
+        <button type="button" class="btn-sec" id="btn-gmail" data-i18n="b_gmail">Abrir en Gmail</button>
+        <button type="button" class="btn-ghost dark-t" id="btn-copy" data-i18n="b_copy">Copiar carta</button>
+        <button type="button" class="btn-ghost dark-t" id="btn-print" data-i18n="b_print">Imprimir o guardar PDF</button>
+        <button type="button" class="btn-ghost dark-t" id="btn-wa-pet" data-i18n="b_wa_pet">Invitar a otros por WhatsApp</button>
+      </div>
+      <p class="small" data-i18n="f_tips">Guarde el número de radicado que le respondan. Si no contestan en el plazo, puede insistir o poner una tutela por violación del derecho de petición. La carta va en español porque así se radica en Colombia.</p>
+    </form>
+    <article class="card carta" id="carta"></article>
+  </div>
+</section>
+
+<!-- DOCUMENTOS -->
+<section id="documentos" class="sec dark">
+  <div class="sec-head">
+    <h2 data-i18n="docs_h">Los documentos que la Alcaldía subió a SECOP</h2>
+    <p class="lead" data-i18n="docs_lead">Ábralos usted mismo. SECOP puede pedirle marcar "No soy un robot".</p>
+  </div>
+  <div class="docs" id="docs"></div>
+  <a class="btn-sec" id="secop-link" target="_blank" rel="noopener" data-i18n="docs_btn">Ver el proceso completo en SECOP II</a>
+</section>
+
+<!-- NOTICIAS -->
+<section id="noticias" class="sec">
+  <div class="sec-head">
+    <h2 data-i18n="news_h">Noticias</h2>
+    <p class="lead" data-i18n="news_lead">El robot busca noticias nuevas cada 30 minutos.</p>
+  </div>
+  <div class="news" id="news"></div>
+</section>
+
+<section class="sec share-sec">
+  <div class="share-bg" style="background-image:url('img/escenario.jpg')"></div>
+  <div class="share-in">
+    <h2 data-i18n="share_h">La plata es de todos. Compártalo.</h2>
+    <div class="hero-cta">
+      <button class="btn-main" id="btn-wa" data-i18n="b_wa">Compartir por WhatsApp</button>
+      <button class="btn-sec" id="btn-share" data-i18n="b_share">Compartir enlace</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p><b>Vibras Positivas HM</b> · Caucasia, Antioquia · <a href="https://www.instagram.com/vibraspositivashm_oficial/" target="_blank" rel="noopener">@vibraspositivashm_oficial</a></p>
+  <p class="small" data-i18n="foot_disc">Datos tomados de SECOP II (datos abiertos de Colombia Compra Eficiente) y de documentos públicos del proceso. Esta app no acusa a nadie: hace preguntas y ayuda a ejercer el control ciudadano. Si un dato cambia en SECOP, la app lo muestra.</p>
+  <p class="small" id="foot-upd"></p>
+</footer>
+
+<div class="toast" id="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

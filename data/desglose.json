@@ -1,0 +1,50 @@
+{
+ "actualizado": "2026-12-17T09:30:00-05:00",
+ "estado": "pendiente",
+ "nota": "En SECOP II, la lista de precios del proceso tiene un solo ítem: 1 unidad por $1.047.391.920 (código UNSPSC 93141701). No hay desglose por artistas, sonido, tarimas ni logística.",
+ "items": [],
+ "fuentes": {
+  "cdp": "CDP 01410",
+  "fecha_cdp": "2026-11-12",
+  "objeto_cdp": "Actividades que promueven el desarrollo empresarial, turístico y cultural del municipio de Caucasia en el marco de las festividades \"Fiestas del Retorno Caucasia 2026\"",
+  "items": [
+   {
+    "valor": 611974659,
+    "rubro": "2.3.2.02.02.008 Servicios prestados a las empresas · 83117 Servicios de gestión de desarrollo empresarial",
+    "proyecto": "Fortalecimiento al sector del emprendimiento del municipio de Caucasia",
+    "producto": "Servicio de asistencia técnica para la generación y formalización de empresa",
+    "meta": "Planes de negocio formulados",
+    "fuente": "Impuesto de transporte por oleoductos y gasoductos",
+    "grupo": "Emprendimiento"
+   },
+   {
+    "valor": 300000000,
+    "rubro": "2.3.2.02.02.009 Servicios para la comunidad · 96210 Promoción de artes escénicas",
+    "proyecto": "Fortalecimiento de infraestructuras y expresiones culturales de Caucasia",
+    "producto": "Servicio de asistencia técnica en procesos de comunicación cultural",
+    "meta": "Personas asistidas técnicamente",
+    "fuente": "Ingresos corrientes de libre destinación",
+    "grupo": "Cultura"
+   },
+   {
+    "valor": 135417261,
+    "rubro": "2.3.2.02.02.009 Servicios para la comunidad · 96210 Promoción de artes escénicas",
+    "proyecto": "Fortalecimiento de infraestructuras y expresiones culturales de Caucasia",
+    "producto": "Servicio de promoción de actividades culturales",
+    "meta": "Eventos de promoción de actividades culturales realizados",
+    "fuente": "Estampilla Pro Cultura",
+    "grupo": "Cultura"
+   }
+  ]
+ },
+ "lista_precios": {
+  "items": 1,
+  "cantidad": 1,
+  "unidad": "UN",
+  "precio_unitario": 1047391920,
+  "unspsc": "93141701",
+  "bpin": "202400000005380",
+  "bpin_estado": "Validado",
+  "cdp_estado_secop": "No se ha iniciado"
+ }
+}

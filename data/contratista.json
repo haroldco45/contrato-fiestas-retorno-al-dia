@@ -1,0 +1,55 @@
+{
+ "actualizado": "2026-12-17T09:30:00-05:00",
+ "nombre": "Corporación de Medios de Antioquia",
+ "nit": "901002135",
+ "items": [
+  {
+   "ref": "CPS-463-2026",
+   "firma": "2026-11-23",
+   "valor": 1047391920,
+   "objeto": "Fiestas del Retorno 2026 (apoyo logístico, artístico, musical y cultural)"
+  },
+  {
+   "ref": "CPS-446-2026",
+   "firma": "2026-10-15",
+   "valor": 200000000,
+   "objeto": "Apoyo a actividades de desarrollo empresarial y emprendimiento: ExpoCaucasia"
+  },
+  {
+   "ref": "CPS-409-2026",
+   "firma": "2026-09-09",
+   "valor": 425062447,
+   "objeto": "Apoyo logístico y operativo: encuentro municipal de jóvenes y familias"
+  },
+  {
+   "ref": "CPS-241-2025",
+   "firma": "2025-06-04",
+   "valor": 200000000,
+   "objeto": "Programas de participación ciudadana: rendición pública de cuentas y control social"
+  },
+  {
+   "ref": "CPS-460-2024",
+   "firma": "2024-09-10",
+   "valor": 158500000,
+   "objeto": "Campaña publicitaria y actualización de censo para el recaudo de impuestos"
+  },
+  {
+   "ref": "CPS-400-2024",
+   "firma": "2024-08-08",
+   "valor": 100000000,
+   "objeto": "Campaña de prevención contra la violencia intrafamiliar"
+  },
+  {
+   "ref": "CPS-182-2024",
+   "firma": "2024-05-03",
+   "valor": 35970000,
+   "objeto": "Campaña publicitaria para el recaudo de impuestos municipales"
+  },
+  {
+   "ref": "CPS-093-2024",
+   "firma": "2024-03-02",
+   "valor": 159430000,
+   "objeto": "Logística integral para comunicaciones y redes sociales de la Alcaldía"
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "actualizado": "2026-12-17T09:30:00-05:00",
+ "nota": "Contratos de la Alcaldía de Caucasia para las Fiestas del Retorno encontrados en SECOP II (datos abiertos).",
+ "items": [
+  {
+   "anio": 2021,
+   "ref": "CO1.PCCNTR.3061229",
+   "contratista": "Marcactiva",
+   "nit": "900309848",
+   "valor": 385000000,
+   "modalidad": "Contratación directa",
+   "firma": "2021-11-23"
+  },
+  {
+   "anio": 2023,
+   "ref": "CPS-243-2023",
+   "contratista": "Cyan Eventos y Logística S.A.S.",
+   "nit": "900478581",
+   "valor": 700000000,
+   "modalidad": "Contratación directa",
+   "firma": "2023-11-14"
+  },
+  {
+   "anio": 2024,
+   "ref": "CPS-629-2024",
+   "contratista": "Suministros ST",
+   "nit": "901587266",
+   "valor": 1000000000,
+   "modalidad": "Contratación directa",
+   "firma": "2024-11-20"
+  },
+  {
+   "anio": 2025,
+   "ref": "CPS-481-2025",
+   "contratista": "Corporación Escuela para la Familia",
+   "nit": "900034794",
+   "valor": 1000000000,
+   "modalidad": "Contratación directa",
+   "firma": "2025-11-24"
+  },
+  {
+   "anio": 2026,
+   "ref": "CPS-463-2026",
+   "contratista": "Corporación de Medios de Antioquia",
+   "nit": "901002135",
+   "valor": 1047391920,
+   "modalidad": "Contratación directa",
+   "firma": "2026-11-23"
+  }
+ ],
+ "relacionados": [
+  {
+   "ref": "CPS-457-2026",
+   "contratista": "Suministros Yire S.A.S.",
+   "valor": 298999990,
+   "firma": "2026-11-12",
+   "objeto": "Apoyo logístico para campañas, jornadas preventivas y actividades de seguridad y sana convivencia durante la temporada decembrina (zona urbana y rural)."
+  }
+ ]
+}

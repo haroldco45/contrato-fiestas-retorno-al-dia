@@ -1,0 +1,15 @@
+{
+  "name": "Contrato Fiestas del Retorno al Día · Caucasia",
+  "short_name": "Contrato 463",
+  "description": "Control ciudadano al contrato CPS-463-2026 de las Fiestas del Retorno de Caucasia: $1.047 millones. ¿En qué se gastó la plata?",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a0c1e",
+  "theme_color": "#0a0c1e",
+  "lang": "es-CO",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
