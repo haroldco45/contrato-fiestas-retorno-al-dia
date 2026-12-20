@@ -1,10 +1,5 @@
 {
- "actualizado": "2026-12-19T17:26:07-05:00",
+ "actualizado": "2026-12-19T20:16:56-05:00",
  "robot": "GitHub Actions cada 30 min",
- "errores": [
-  "contrato: jbjy-vk9h HTTP 503",
-  "documentos: dmgg-8hin HTTP 503",
-  "historial: jbjy-vk9h HTTP 503",
-  "contratista: jbjy-vk9h HTTP 503"
- ]
+ "errores": []
 }
